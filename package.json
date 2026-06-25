@@ -1,0 +1,18 @@
+{
+  "name": "airecruiter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-Tenant AI Recruitment Operating System",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:mcp": "npm run dev --prefix mcp-server",
+    "dev:ai": "cd ai-service && uvicorn app.main:app --reload --port 8000",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install --prefix mcp-server",
+    "seed": "npm run seed --prefix backend",
+    "keys:generate": "npm run keys:generate --prefix backend"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
